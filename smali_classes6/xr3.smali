@@ -1,0 +1,180 @@
+.class public final Lxr3;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lic7;
+
+
+# instance fields
+.field public final a:Lwkq;
+
+.field public final b:Ltac;
+
+
+# direct methods
+.method public constructor <init>(Lwkq;Ltac;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lxr3;->a:Lwkq;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lxr3;->b:Ltac;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lsc7;)J
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Ltimber/log/Timber;->Forest:Ltimber/log/Timber$Forest;
+
+    .line 5
+    .line 6
+    const-string v1, "CACHE_DEBUG"
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Ltimber/log/Timber$Forest;->tag(Ljava/lang/String;)Ltimber/log/Timber$Tree;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    sget-object v1, Lxq3;->a:Lkotlin/text/Regex;
+
+    .line 13
+    .line 14
+    iget-object v1, p0, Lxr3;->a:Lwkq;
+
+    .line 15
+    .line 16
+    invoke-static {v1, p1}, Lxq3;->e(Lqp3;Lsc7;)Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1, v2}, Ltimber/log/Timber$Tree;->d(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Lxr3;->b:Ltac;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, p1}, Ltac;->a(Lsc7;)J
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-wide v0
+
+    .line 32
+    return-wide v0
+.end method
+
+.method public final close()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxr3;->b:Ltac;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ltac;->close()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final getUri()Landroid/net/Uri;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxr3;->b:Ltac;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Ltac;->f:Landroid/net/Uri;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public final q(Lp9t;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lxr3;->b:Ltac;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0, p1}, Ler2;->q(Lp9t;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final read([BII)I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lxr3;->b:Ltac;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0, p1, p2, p3}, Ltac;->read([BII)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p1
+
+    .line 10
+    return p1
+.end method

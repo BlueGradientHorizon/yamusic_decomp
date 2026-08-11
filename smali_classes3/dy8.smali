@@ -1,0 +1,165 @@
+.class public abstract Ldy8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lu0c;
+
+.field public static final b:Lu0c;
+
+.field public static final c:Lu0c;
+
+.field public static final d:Lu0c;
+
+.field public static final e:Lrd8;
+
+.field public static final f:Lay8;
+
+.field public static final g:Lay8;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-wide/16 v0, 0x320
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-static {v0}, Loyo;->M(Ljava/lang/Object;)Lu0c;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, Ldy8;->a:Lu0c;
+
+    .line 12
+    .line 13
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 14
+    .line 15
+    invoke-static {v0}, Loyo;->M(Ljava/lang/Object;)Lu0c;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    sput-object v0, Ldy8;->b:Lu0c;
+
+    .line 20
+    .line 21
+    const-wide/16 v0, 0x1
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-static {v0}, Loyo;->M(Ljava/lang/Object;)Lu0c;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    sput-object v0, Ldy8;->c:Lu0c;
+
+    .line 32
+    .line 33
+    const-wide/16 v0, 0x0
+
+    .line 34
+    .line 35
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v0
+
+    .line 39
+    invoke-static {v0}, Loyo;->M(Ljava/lang/Object;)Lu0c;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    sput-object v0, Ldy8;->d:Lu0c;
+
+    .line 44
+    .line 45
+    new-instance v0, Lrd8;
+
+    .line 46
+    .line 47
+    const/16 v1, 0x1d
+
+    .line 48
+    .line 49
+    invoke-direct {v0, v1}, Lrd8;-><init>(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    sput-object v0, Ldy8;->e:Lrd8;
+
+    .line 53
+    .line 54
+    new-instance v0, Lay8;
+
+    .line 55
+    .line 56
+    const/4 v1, 0x0
+
+    .line 57
+    invoke-direct {v0, v1}, Lay8;-><init>(I)V
+
+    .line 58
+    .line 59
+    .line 60
+    sput-object v0, Ldy8;->f:Lay8;
+
+    .line 61
+    .line 62
+    new-instance v0, Lay8;
+
+    .line 63
+    .line 64
+    const/4 v1, 0x1
+
+    .line 65
+    invoke-direct {v0, v1}, Lay8;-><init>(I)V
+
+    .line 66
+    .line 67
+    .line 68
+    sput-object v0, Ldy8;->g:Lay8;
+
+    .line 69
+    .line 70
+    return-void
+.end method

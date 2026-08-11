@@ -1,0 +1,534 @@
+.class public final Lxx9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lwkp;
+.implements Lrz7;
+
+
+# instance fields
+.field public final a:Lc8f;
+
+
+# direct methods
+.method public constructor <init>(Lc8f;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lxx9;->a:Lc8f;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lpak;Lorg/json/JSONObject;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    invoke-static {p2}, Ljh3;->r0(Lorg/json/JSONObject;)Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-interface {p1}, Lpak;->b()Lobs;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    invoke-interface {v1, v0}, Lobs;->get(Ljava/lang/String;)Lm8f;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    instance-of v2, v1, Lby9;
+
+    .line 14
+    .line 15
+    const/4 v3, 0x0
+
+    .line 16
+    if-eqz v2, :cond_0
+
+    .line 17
+    .line 18
+    check-cast v1, Lby9;
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move-object v1, v3
+
+    .line 22
+    :goto_0
+    const-string v2, "translation-percentage"
+
+    .line 23
+    .line 24
+    const-string v4, "translation-fixed"
+
+    .line 25
+    .line 26
+    if-eqz v1, :cond_3
+
+    .line 27
+    .line 28
+    instance-of v0, v1, Lzx9;
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    move-object v0, v4
+
+    .line 33
+    goto :goto_2
+
+    .line 34
+    :cond_1
+    instance-of v0, v1, Lay9;
+
+    .line 35
+    .line 36
+    if-eqz v0, :cond_2
+
+    .line 37
+    .line 38
+    move-object v0, v2
+
+    .line 39
+    goto :goto_2
+
+    .line 40
+    :cond_2
+    invoke-static {}, Lc6e;->r()V
+
+    .line 41
+    .line 42
+    .line 43
+    :goto_1
+    const/4 p1, 0x0
+
+    .line 44
+    goto/16 :goto_8
+
+    .line 45
+    .line 46
+    :cond_3
+    :goto_2
+    invoke-virtual {v0, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v4
+
+    .line 50
+    iget-object v5, p0, Lxx9;->a:Lc8f;
+
+    .line 51
+    .line 52
+    if-eqz v4, :cond_7
+
+    .line 53
+    .line 54
+    new-instance v0, Lzx9;
+
+    .line 55
+    .line 56
+    iget-object v2, v5, Lc8f;->J3:Lc1s;
+
+    .line 57
+    .line 58
+    invoke-virtual {v2}, Lc1s;->getValue()Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v2
+
+    .line 62
+    check-cast v2, Lx09;
+
+    .line 63
+    .line 64
+    if-eqz v1, :cond_6
+
+    .line 65
+    .line 66
+    instance-of v3, v1, Lzx9;
+
+    .line 67
+    .line 68
+    if-eqz v3, :cond_4
+
+    .line 69
+    .line 70
+    check-cast v1, Lzx9;
+
+    .line 71
+    .line 72
+    iget-object v1, v1, Lzx9;->a:La19;
+
+    .line 73
+    .line 74
+    :goto_3
+    move-object v3, v1
+
+    .line 75
+    goto :goto_4
+
+    .line 76
+    :cond_4
+    instance-of v3, v1, Lay9;
+
+    .line 77
+    .line 78
+    if-eqz v3, :cond_5
+
+    .line 79
+    .line 80
+    check-cast v1, Lay9;
+
+    .line 81
+    .line 82
+    iget-object v1, v1, Lay9;->a:Lve9;
+
+    .line 83
+    .line 84
+    goto :goto_3
+
+    .line 85
+    :cond_5
+    invoke-static {}, Lc6e;->r()V
+
+    .line 86
+    .line 87
+    .line 88
+    goto :goto_1
+
+    .line 89
+    :cond_6
+    :goto_4
+    check-cast v3, La19;
+
+    .line 90
+    .line 91
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 92
+    .line 93
+    .line 94
+    invoke-static {p1, v3, p2}, Lx09;->c(Lpak;La19;Lorg/json/JSONObject;)La19;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object p1
+
+    .line 98
+    invoke-direct {v0, p1}, Lzx9;-><init>(La19;)V
+
+    .line 99
+    .line 100
+    .line 101
+    :goto_5
+    move-object p1, v0
+
+    .line 102
+    goto :goto_8
+
+    .line 103
+    :cond_7
+    invoke-virtual {v0, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 104
+    .line 105
+    .line 106
+    move-result v2
+
+    .line 107
+    if-eqz v2, :cond_b
+
+    .line 108
+    .line 109
+    new-instance v0, Lay9;
+
+    .line 110
+    .line 111
+    iget-object v2, v5, Lc8f;->X5:Lc1s;
+
+    .line 112
+    .line 113
+    invoke-virtual {v2}, Lc1s;->getValue()Ljava/lang/Object;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v2
+
+    .line 117
+    check-cast v2, Lte9;
+
+    .line 118
+    .line 119
+    if-eqz v1, :cond_a
+
+    .line 120
+    .line 121
+    instance-of v3, v1, Lzx9;
+
+    .line 122
+    .line 123
+    if-eqz v3, :cond_8
+
+    .line 124
+    .line 125
+    check-cast v1, Lzx9;
+
+    .line 126
+    .line 127
+    iget-object v1, v1, Lzx9;->a:La19;
+
+    .line 128
+    .line 129
+    :goto_6
+    move-object v3, v1
+
+    .line 130
+    goto :goto_7
+
+    .line 131
+    :cond_8
+    instance-of v3, v1, Lay9;
+
+    .line 132
+    .line 133
+    if-eqz v3, :cond_9
+
+    .line 134
+    .line 135
+    check-cast v1, Lay9;
+
+    .line 136
+    .line 137
+    iget-object v1, v1, Lay9;->a:Lve9;
+
+    .line 138
+    .line 139
+    goto :goto_6
+
+    .line 140
+    :cond_9
+    invoke-static {}, Lc6e;->r()V
+
+    .line 141
+    .line 142
+    .line 143
+    goto :goto_1
+
+    .line 144
+    :cond_a
+    :goto_7
+    check-cast v3, Lve9;
+
+    .line 145
+    .line 146
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-static {p1, v3, p2}, Lte9;->c(Lpak;Lve9;Lorg/json/JSONObject;)Lve9;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p1
+
+    .line 153
+    invoke-direct {v0, p1}, Lay9;-><init>(Lve9;)V
+
+    .line 154
+    .line 155
+    .line 156
+    goto :goto_5
+
+    .line 157
+    :goto_8
+    return-object p1
+
+    .line 158
+    :cond_b
+    const-string p1, "type"
+
+    .line 159
+    .line 160
+    invoke-static {p2, p1, v0}, Lwak;->l(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)Lvak;
+
+    .line 161
+    .line 162
+    .line 163
+    move-result-object p1
+
+    .line 164
+    throw p1
+.end method
+
+.method public final bridge synthetic b(Lpak;Ljava/lang/Object;)Lorg/json/JSONObject;
+    .locals 0
+
+    .line 1
+    check-cast p2, Lby9;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lxx9;->c(Lpak;Lby9;)Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public final c(Lpak;Lby9;)Lorg/json/JSONObject;
+    .locals 2
+
+    .line 1
+    instance-of v0, p2, Lzx9;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lxx9;->a:Lc8f;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, v1, Lc8f;->J3:Lc1s;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Lc1s;->getValue()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    check-cast v0, Lx09;
+
+    .line 14
+    .line 15
+    check-cast p2, Lzx9;
+
+    .line 16
+    .line 17
+    iget-object p2, p2, Lzx9;->a:La19;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {p1, p2}, Lx09;->d(Lpak;La19;)Lorg/json/JSONObject;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    return-object p1
+
+    .line 27
+    :cond_0
+    instance-of v0, p2, Lay9;
+
+    .line 28
+    .line 29
+    if-eqz v0, :cond_1
+
+    .line 30
+    .line 31
+    iget-object v0, v1, Lc8f;->X5:Lc1s;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Lc1s;->getValue()Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    check-cast v0, Lte9;
+
+    .line 38
+    .line 39
+    check-cast p2, Lay9;
+
+    .line 40
+    .line 41
+    iget-object p2, p2, Lay9;->a:Lve9;
+
+    .line 42
+    .line 43
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-static {p1, p2}, Lte9;->d(Lpak;Lve9;)Lorg/json/JSONObject;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    return-object p1
+
+    .line 51
+    :cond_1
+    invoke-static {}, Lc6e;->r()V
+
+    .line 52
+    .line 53
+    .line 54
+    const/4 p1, 0x0
+
+    .line 55
+    return-object p1
+.end method

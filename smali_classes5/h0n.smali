@@ -1,0 +1,53 @@
+.class public abstract Lh0n;
+.super Ln0n;
+.source "SourceFile"
+
+# interfaces
+.implements Lzaf;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ln0n;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final computeReflected()Loaf;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lqtn;->a:Lrtn;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-interface {p0}, Lzaf;->get()Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

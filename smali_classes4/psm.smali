@@ -1,0 +1,25 @@
+.class public final Lpsm;
+.super Lssm;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lnik;
+
+
+# direct methods
+.method public constructor <init>(Lnik;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lpsm;->a:Lnik;
+
+    .line 5
+    .line 6
+    return-void
+.end method

@@ -1,0 +1,236 @@
+.class public final Lxj8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lwkp;
+.implements Lmbs;
+
+
+# instance fields
+.field public final a:Lc8f;
+
+
+# direct methods
+.method public constructor <init>(Lc8f;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lxj8;->a:Lc8f;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Lpak;Lorg/json/JSONObject;)Lm8f;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, p1, v0, p2}, Lxj8;->c(Lpak;Lzj8;Lorg/json/JSONObject;)Lzj8;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p1
+
+    .line 6
+    return-object p1
+.end method
+
+.method public final bridge synthetic b(Lpak;Ljava/lang/Object;)Lorg/json/JSONObject;
+    .locals 0
+
+    .line 1
+    check-cast p2, Lzj8;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lxj8;->d(Lpak;Lzj8;)Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public final c(Lpak;Lzj8;Lorg/json/JSONObject;)Lzj8;
+    .locals 7
+
+    .line 1
+    invoke-interface {p1}, Lpak;->d()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v3
+
+    .line 5
+    invoke-static {p1}, Lkyg;->i0(Lpak;)Lc2k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    new-instance p1, Lzj8;
+
+    .line 10
+    .line 11
+    const/4 v6, 0x0
+
+    .line 12
+    if-eqz p2, :cond_0
+
+    .line 13
+    .line 14
+    iget-object v1, p2, Lzj8;->a:Liac;
+
+    .line 15
+    .line 16
+    move-object v4, v1
+
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    move-object v4, v6
+
+    .line 19
+    :goto_0
+    iget-object v1, p0, Lxj8;->a:Lc8f;
+
+    .line 20
+    .line 21
+    iget-object v5, v1, Lc8f;->G9:Lc1s;
+
+    .line 22
+    .line 23
+    const-string v2, "value"
+
+    .line 24
+    .line 25
+    move-object v1, p3
+
+    .line 26
+    invoke-static/range {v0 .. v5}, Lgaw;->J(Lc2k;Lorg/json/JSONObject;Ljava/lang/String;ZLiac;Llsf;)Liac;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p3
+
+    .line 30
+    sget-object v2, Ltft;->c:Luy8;
+
+    .line 31
+    .line 32
+    if-eqz p2, :cond_1
+
+    .line 33
+    .line 34
+    iget-object v6, p2, Lzj8;->b:Liac;
+
+    .line 35
+    .line 36
+    :cond_1
+    move v4, v3
+
+    .line 37
+    move-object v5, v6
+
+    .line 38
+    move-object v3, v2
+
+    .line 39
+    const-string v2, "variable_name"
+
+    .line 40
+    .line 41
+    invoke-static/range {v0 .. v5}, Lgaw;->L(Lc2k;Lorg/json/JSONObject;Ljava/lang/String;Lsft;ZLiac;)Liac;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p2
+
+    .line 45
+    invoke-direct {p1, p3, p2}, Lzj8;-><init>(Liac;Liac;)V
+
+    .line 46
+    .line 47
+    .line 48
+    return-object p1
+.end method
+
+.method public final d(Lpak;Lzj8;)Lorg/json/JSONObject;
+    .locals 4
+
+    .line 1
+    const-string v0, "type"
+
+    .line 2
+    .line 3
+    const-string v1, "set_variable"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0, v1}, Lhxj;->w(Lpak;Ljava/lang/String;Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iget-object v1, p2, Lzj8;->a:Liac;
+
+    .line 10
+    .line 11
+    iget-object v2, p0, Lxj8;->a:Lc8f;
+
+    .line 12
+    .line 13
+    iget-object v2, v2, Lc8f;->G9:Lc1s;
+
+    .line 14
+    .line 15
+    const-string v3, "value"
+
+    .line 16
+    .line 17
+    invoke-static {p1, v0, v3, v1, v2}, Lgaw;->j0(Lpak;Lorg/json/JSONObject;Ljava/lang/String;Liac;Llsf;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const-string v1, "variable_name"
+
+    .line 21
+    .line 22
+    iget-object p2, p2, Lzj8;->b:Liac;
+
+    .line 23
+    .line 24
+    invoke-static {p1, v0, v1, p2}, Lgaw;->g0(Lpak;Lorg/json/JSONObject;Ljava/lang/String;Liac;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v0
+.end method

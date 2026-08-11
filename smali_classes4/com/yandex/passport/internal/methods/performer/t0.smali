@@ -1,0 +1,101 @@
+.class public final Lcom/yandex/passport/internal/methods/performer/t0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yandex/passport/internal/methods/performer/y0;
+
+
+# instance fields
+.field public final a:Lcom/yandex/passport/internal/usecase/k0;
+
+.field public final b:Lcom/yandex/passport/internal/usecase/m1;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/passport/internal/usecase/k0;Lcom/yandex/passport/internal/usecase/m1;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object p1, p0, Lcom/yandex/passport/internal/methods/performer/t0;->a:Lcom/yandex/passport/internal/usecase/k0;
+
+    .line 11
+    .line 12
+    iput-object p2, p0, Lcom/yandex/passport/internal/methods/performer/t0;->b:Lcom/yandex/passport/internal/usecase/m1;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final u(Lcom/yandex/passport/internal/methods/v5;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, Lcom/yandex/passport/internal/methods/v4;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lcom/yandex/passport/internal/methods/v4;->c:Lcom/yandex/passport/internal/methods/g6;
+
+    .line 4
+    .line 5
+    iget-object p1, p1, Lcom/yandex/passport/internal/methods/v;->c:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast p1, Lcom/yandex/passport/api/z1;
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Lcom/yandex/plus/pay/ui/core/b;->L(Lcom/yandex/passport/api/z1;)Lcom/yandex/passport/common/core/f;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    new-instance v0, Lcom/yandex/passport/internal/impl/m0;
+
+    .line 14
+    .line 15
+    const/4 v1, 0x0
+
+    .line 16
+    const/16 v2, 0x16
+
+    .line 17
+    .line 18
+    invoke-direct {v0, p0, p1, v1, v2}, Lcom/yandex/passport/internal/impl/m0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-static {v0}, Lcom/yandex/passport/internal/ui/a;->A(Lkotlin/jvm/functions/Function2;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p1
+
+    .line 25
+    return-object p1
+.end method

@@ -1,0 +1,162 @@
+.class public final synthetic Leo9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    iput v0, p0, Leo9;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljo9;)V
+    .locals 0
+
+    .line 2
+    const/4 p1, 0x1
+
+    iput p1, p0, Leo9;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ldg0;)V
+    .locals 5
+
+    .line 1
+    iget v0, p0, Leo9;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lbrn;
+
+    .line 7
+    .line 8
+    new-instance v1, Lgo9;
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    invoke-direct {v1, p1, v2}, Lgo9;-><init>(Ldg0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Lbrn;-><init>(Lkotlin/jvm/functions/Function0;)V
+
+    .line 15
+    .line 16
+    .line 17
+    new-instance v1, Ltkr;
+
+    .line 18
+    .line 19
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 20
+    .line 21
+    .line 22
+    const/4 v3, 0x1
+
+    .line 23
+    new-array v4, v3, [Lrkr;
+
+    .line 24
+    .line 25
+    aput-object v1, v4, v2
+
+    .line 26
+    .line 27
+    invoke-static {v4, v3}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v1
+
+    .line 31
+    check-cast v1, [Lrkr;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, v3, v1}, Lbrn;->F(I[Lrkr;)Lypb;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-static {p1}, Ljo9;->l(Ldg0;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :pswitch_0
+    :try_start_0
+    const-string v0, "\n    CREATE TABLE IF NOT EXISTS raw_json(\n    raw_json_id TEXT NOT NULL PRIMARY KEY,\n    raw_json_data BLOB NULLABLE)"
+
+    .line 41
+    .line 42
+    iget-object p1, p1, Ldg0;->a:Landroid/database/sqlite/SQLiteDatabase;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1, v0}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;)V
+    :try_end_0
+    .catch Landroid/database/SQLException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    :catch_0
+    move-exception p1
+
+    .line 49
+    new-instance v0, Landroid/database/SQLException;
+
+    .line 50
+    .line 51
+    const-string v1, "Create \"raw_json\" table"
+
+    .line 52
+    .line 53
+    invoke-direct {v0, v1, p1}, Landroid/database/SQLException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 54
+    .line 55
+    .line 56
+    throw v0
+
+    .line 57
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

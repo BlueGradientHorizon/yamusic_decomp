@@ -1,0 +1,195 @@
+.class public final Lcom/yandex/passport/data/network/xb;
+.super Lcom/yandex/passport/data/network/core/b;
+.source "SourceFile"
+
+
+# instance fields
+.field public final f:Lcom/yandex/passport/data/network/tb;
+
+.field public final g:Lcom/yandex/passport/data/network/core/x;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/passport/common/coroutine/a;Lcom/yandex/passport/common/network/j0;Lcom/yandex/passport/internal/network/b;Lcom/yandex/passport/data/network/tb;Lcom/yandex/passport/common/core/a;Lcom/yandex/passport/common/core/a;Lcom/yandex/passport/data/network/core/x;)V
+    .locals 6
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    .line 21
+    .line 22
+    move-object v0, p0
+
+    .line 23
+    move-object v1, p1
+
+    .line 24
+    move-object v3, p2
+
+    .line 25
+    move-object v2, p3
+
+    .line 26
+    move-object v4, p5
+
+    .line 27
+    move-object v5, p6
+
+    .line 28
+    invoke-direct/range {v0 .. v5}, Lcom/yandex/passport/data/network/core/b;-><init>(Lcom/yandex/passport/common/coroutine/a;Lcom/yandex/passport/internal/network/b;Lcom/yandex/passport/common/domain/a;Lcom/yandex/passport/data/network/core/e;Lcom/yandex/passport/data/network/core/f;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iput-object p4, v0, Lcom/yandex/passport/data/network/xb;->f:Lcom/yandex/passport/data/network/tb;
+
+    .line 32
+    .line 33
+    iput-object p7, v0, Lcom/yandex/passport/data/network/xb;->g:Lcom/yandex/passport/data/network/core/x;
+
+    .line 34
+    .line 35
+    return-void
+.end method
+
+
+# virtual methods
+.method public final s(Ljava/lang/Object;Lkhw;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, Lcom/yandex/passport/data/network/rb;
+
+    .line 2
+    .line 3
+    new-instance v0, Lcom/yandex/passport/data/network/core/v;
+
+    .line 4
+    .line 5
+    new-instance v1, Lewv;
+
+    .line 6
+    .line 7
+    const/16 v2, 0x14
+
+    .line 8
+    .line 9
+    invoke-direct {v1, v2, p0, p1}, Lewv;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    const-string v2, "TryAddPlusDeviceRequest"
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p1, v2, v1}, Lcom/yandex/passport/data/network/core/v;-><init>(Lcom/yandex/passport/data/network/core/u;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p1, p0, Lcom/yandex/passport/data/network/xb;->g:Lcom/yandex/passport/data/network/core/x;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0, p2}, Landroidx/core/app/n0;->g(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    return-object p1
+.end method
+
+.method public final u()Lcom/yandex/passport/data/network/core/d;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yandex/passport/data/network/xb;->f:Lcom/yandex/passport/data/network/tb;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final v(Ljava/lang/Object;Lkhw;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, Lcom/yandex/passport/data/network/rb;
+
+    .line 2
+    .line 3
+    new-instance v0, Lcom/yandex/passport/data/network/core/v;
+
+    .line 4
+    .line 5
+    new-instance v1, Lewv;
+
+    .line 6
+    .line 7
+    const/16 v2, 0x14
+
+    .line 8
+    .line 9
+    invoke-direct {v1, v2, p0, p1}, Lewv;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    const-string v2, "TryAddPlusDeviceRequest"
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p1, v2, v1}, Lcom/yandex/passport/data/network/core/v;-><init>(Lcom/yandex/passport/data/network/core/u;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p1, p0, Lcom/yandex/passport/data/network/xb;->g:Lcom/yandex/passport/data/network/core/x;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0, p2}, Landroidx/core/app/n0;->g(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    return-object p1
+.end method

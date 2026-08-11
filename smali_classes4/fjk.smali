@@ -1,0 +1,128 @@
+.class public final Lfjk;
+.super Lfkf;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic r:I
+
+.field public final synthetic s:Lwqk;
+
+.field public final synthetic t:Lju7;
+
+.field public final synthetic u:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lwqk;Lju7;Ljava/lang/String;I)V
+    .locals 0
+
+    .line 1
+    iput p4, p0, Lfjk;->r:I
+
+    iput-object p1, p0, Lfjk;->s:Lwqk;
+
+    iput-object p2, p0, Lfjk;->t:Lju7;
+
+    iput-object p3, p0, Lfjk;->u:Ljava/lang/String;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lfkf;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lfjk;->r:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lfjk;->t:Lju7;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v0, v0, Lju7;->a:Landroid/net/Uri;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lfjk;->u:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iget-object v2, p0, Lfjk;->s:Lwqk;
+
+    .line 16
+    .line 17
+    invoke-virtual {v2, v0, v1}, Lwqk;->p(Landroid/net/Uri;Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 21
+    .line 22
+    return-object v0
+
+    .line 23
+    :pswitch_0
+    iget-object v0, p0, Lfjk;->t:Lju7;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v0, v0, Lju7;->a:Landroid/net/Uri;
+
+    .line 29
+    .line 30
+    iget-object v1, p0, Lfjk;->u:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    iget-object v2, p0, Lfjk;->s:Lwqk;
+
+    .line 33
+    .line 34
+    invoke-virtual {v2, v0, v1}, Lwqk;->p(Landroid/net/Uri;Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 38
+    .line 39
+    return-object v0
+
+    .line 40
+    nop
+
+    .line 41
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

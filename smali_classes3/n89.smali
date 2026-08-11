@@ -1,0 +1,48 @@
+.class public abstract Ln89;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lc3f;
+.implements Lm8f;
+
+
+# virtual methods
+.method public final r()Lorg/json/JSONObject;
+    .locals 2
+
+    .line 1
+    sget-object v0, Lpk3;->b:Lc8f;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lc8f;->Q4:Lc1s;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lc1s;->getValue()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    check-cast v0, Ld89;
+
+    .line 10
+    .line 11
+    sget-object v1, Lpk3;->a:Lpt0;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1, p0}, Ld89;->c(Lpak;Ln89;)Lorg/json/JSONObject;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
+.end method

@@ -1,0 +1,48 @@
+.class public final Lbrv;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lyqv;
+
+
+# instance fields
+.field public final a:Lc1s;
+
+
+# direct methods
+.method public constructor <init>(Lhd7;Lbut;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lhec;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    invoke-direct {v0, p1, p2, v1}, Lhec;-><init>(Lhd7;Lbut;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {v0}, Lluf;->b(Lkotlin/jvm/functions/Function0;)Lc1s;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iput-object p1, p0, Lbrv;->a:Lc1s;
+
+    .line 15
+    .line 16
+    return-void
+.end method
